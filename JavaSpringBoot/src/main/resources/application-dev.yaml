@@ -1,0 +1,16 @@
+spring:
+  config:
+    activate:
+      on-profile: dev
+
+langchain4j:
+  ollama:
+    chat-model:
+      base-url: "http://localhost:11434"
+      model-name: "gemma3:4b"
+      log-requests-and-responses: true
+
+logging:
+  level:
+    dev.langchain4j: DEBUG
+
